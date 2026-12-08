@@ -6,6 +6,7 @@
 # that have been made to the config outside of this repo will be deleted.
 
 echo "Applying config to system."
+echo "System information: $(uname -a)"
 echo "SHELL: $SHELL"
 
 # Terminal (Linux only)
