@@ -21,6 +21,8 @@ alias gplbom="git pull --rebase origin master"
 alias prr="gh pr view --web"
 alias grr="gh repo view --web"
 alias 66="cd ~/dev/ai/"
+alias 666="cd ~/dev/work/charity-plus-plan"
+alias 777="cd ~/dev/work/"
 alias 99="cd ~/dev/df/"
 alias wt="worktree "
 
