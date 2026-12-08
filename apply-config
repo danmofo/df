@@ -9,7 +9,7 @@ echo "Applying config to system."
 echo "SHELL: $SHELL"
 
 # Terminal (Linux only)
-if command -v alacritty &> /dev/null; then
+if command -v ~/.cargo/bin/alacritty &> /dev/null; then
     echo "Adding alacritty config"
     mkdir -p ~/.config/alacritty/
     cp alacritty.toml ~/.config/alacritty/alacritty.toml
