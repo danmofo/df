@@ -39,3 +39,4 @@ I also did the following so the WM works properly:
 - Change main computer to use pure i3 instead of this bastardised KDE plasma with i3
 - Write instructions for using nerd-dictation
 - Copy `.profile`
+- Use symlinks instead of copying files, with an option/flag to clean up old stuff if things get renamed/moved
